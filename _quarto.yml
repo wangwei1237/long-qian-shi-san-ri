@@ -1,0 +1,58 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  site-url: https://wangwei1237.github.io/long-qian-shi-san-ri/
+  title: "龙潜十三日"
+  subtitle: "洪熙元年大明宫变与千里奔丧风云录"
+  author: "明史风华演义"
+  date: "2026-11-29"
+  search: true
+  page-navigation: true
+  chapters:
+    - index.qmd
+    - part: "第一卷 · 钦安冰寒"
+      chapters:
+        - chapters/01-qinan-bingjian.qmd
+        - chapters/02-mibu-fasang.qmd
+        - chapters/03-xihuamen-jiuzhang.qmd
+        - chapters/04-jinling-dizhen.qmd
+        - chapters/05-guazhou-yanwu.qmd
+    - part: "第二卷 · 运河杀机"
+      chapters:
+        - chapters/06-lean-langyan.qmd
+        - chapters/07-qingjiangpu-shuigui.qmd
+        - chapters/08-suqian-qinchai.qmd
+        - chapters/09-kunning-dujiu.qmd
+        - chapters/10-yongshou-xueshu.qmd
+    - part: "第三卷 · 血战齐鲁"
+      chapters:
+        - chapters/11-lvlianghong-yehui.qmd
+        - chapters/12-gaotang-xuezhan.qmd
+        - chapters/13-dezhou-fuqiao.qmd
+        - chapters/14-zhaoyu-candeng.qmd
+        - chapters/15-wumen-bingbian.qmd
+    - part: "第四卷 · 良乡龙吟"
+      chapters:
+        - chapters/16-cangzhou-anliu.qmd
+        - chapters/17-hejian-zhuxin.qmd
+        - chapters/18-liangxiang-yizhao.qmd
+        - chapters/19-zongrenfu-duihua.qmd
+        - chapters/20-xuanzong-dengji.qmd
+  appendices:
+    - appendix-history.qmd
+
+lang: zh-Hans
+
+format:
+  html:
+    theme: litera
+    css: styles/custom.css
+    toc: true
+    toc-depth: 2
+    number-sections: false
+    smooth-scroll: true
+    fontsize: 1.08rem
+    linestretch: 1.85
+    code-fold: false

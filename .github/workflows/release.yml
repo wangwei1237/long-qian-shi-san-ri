@@ -1,0 +1,25 @@
+name: Release novel
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: '1.4.553'
+      - run: quarto render
+      - name: Package and publish the rendered book
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -s _book/index.html
+          test -s _book/appendix-history.html
+          printf '%s\n' "$GITHUB_REF_NAME" > _book/release-version.txt
+          mv _book long-qian-shi-san-ri
+          tar czf long-qian-shi-san-ri.tar.gz long-qian-shi-san-ri
+          gh release create "$GITHUB_REF_NAME" long-qian-shi-san-ri.tar.gz --verify-tag --title "$GITHUB_REF_NAME" --generate-notes
