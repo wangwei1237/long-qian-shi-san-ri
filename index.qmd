@@ -1,3 +1,9 @@
+---
+format:
+  html:
+    include-after-body: _comments.html
+---
+
 # 卷首 · 四十三字背后的大明惊雷 {.unnumbered}
 
 > 夏四月，以南京地屡震，命往居守。**五月庚辰，仁宗不豫，玺书召还。六月辛丑，还至良乡，受遗诏，入宫发丧。**
