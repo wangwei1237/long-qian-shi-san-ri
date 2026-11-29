@@ -31,7 +31,7 @@ jobs:
     steps:
       - name: Notify the blog of the published release
         env:
-          GH_TOKEN: ${{ secrets.BLOG_DISPATCH_TOKEN }}
+          GH_TOKEN: ${{ secrets.TOKEN }}
         run: |
           gh api --method POST repos/wangwei1237/wangwei1237.github.io_src/dispatches \
             -f event_type=update \
