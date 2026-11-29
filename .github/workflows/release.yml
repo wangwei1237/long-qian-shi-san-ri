@@ -1,7 +1,13 @@
 name: Release novel
 on:
-  push:
-    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      version:
+        description: '发布版本号，例如 v1.0.2'
+        required: true
+        type: string
+env:
+  RELEASE_VERSION: ${{ inputs.version }}
 permissions:
   contents: write
 jobs:
@@ -9,6 +15,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Validate release tag
+        run: |
+          git check-ref-format "refs/tags/$RELEASE_VERSION"
+          if [[ "$RELEASE_VERSION" != v* ]]; then
+            echo "::error::版本号须以 v 开头，例如 v1.0.2"
+            exit 1
+          fi
+          existing=$(git ls-remote --refs origin "refs/tags/$RELEASE_VERSION")
+          if [[ -n "$existing" ]]; then
+            git fetch origin "refs/tags/$RELEASE_VERSION"
+            if [[ "$(git rev-parse 'FETCH_HEAD^{commit}')" != "$GITHUB_SHA" ]]; then
+              echo "::error::该版本标签已指向其他提交，请使用新版本号。"
+              exit 1
+            fi
+          fi
       - uses: quarto-dev/quarto-actions/setup@v2
         with:
           version: '1.4.553'
@@ -19,10 +40,10 @@ jobs:
         run: |
           test -s _book/index.html
           test -s _book/appendix-history.html
-          printf '%s\n' "$GITHUB_REF_NAME" > _book/release-version.txt
+          printf '%s\n' "$RELEASE_VERSION" > _book/release-version.txt
           mv _book long-qian-shi-san-ri
           tar czf long-qian-shi-san-ri.tar.gz long-qian-shi-san-ri
-          gh release create "$GITHUB_REF_NAME" long-qian-shi-san-ri.tar.gz --verify-tag --title "$GITHUB_REF_NAME" --generate-notes
+          gh release create "$RELEASE_VERSION" long-qian-shi-san-ri.tar.gz --target "$GITHUB_SHA" --title "$RELEASE_VERSION" --generate-notes
 
   notify_blog:
     needs: release
@@ -36,4 +57,4 @@ jobs:
           gh api --method POST repos/wangwei1237/wangwei1237.github.io_src/dispatches \
             -f event_type=update \
             -f "client_payload[from]=$GITHUB_REPOSITORY" \
-            -f "client_payload[msg]=$GITHUB_REF_NAME"
+            -f "client_payload[msg]=$RELEASE_VERSION"
