@@ -1,5 +1,7 @@
 # 龙潜十三日
 
+<img src="cover.png" alt="《龙潜十三日》封面" width="240">
+
 洪熙元年大明宫变与千里奔丧风云录。
 
 [在线阅读](https://wangwei1237.github.io/long-qian-shi-san-ri/)

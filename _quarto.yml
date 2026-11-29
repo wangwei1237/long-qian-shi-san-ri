@@ -3,6 +3,7 @@ project:
   output-dir: _book
 
 book:
+  cover-image: cover.png
   site-url: https://wangwei1237.github.io/long-qian-shi-san-ri/
   title: "龙潜十三日"
   subtitle: "洪熙元年大明宫变与千里夺位风云录"
