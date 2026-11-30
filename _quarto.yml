@@ -23,24 +23,40 @@ book:
     - part: "第二卷 · 运河杀机"
       chapters:
         - chapters/06-lean-langyan.qmd
-        - chapters/07-qingjiangpu-shuigui.qmd
-        - chapters/08-suqian-qinchai.qmd
-        - chapters/09-kunning-dujiu.qmd
-        - chapters/10-yongshou-xueshu.qmd
+        - chapters/07-jinling-zhiju.qmd
+        - chapters/08-gaoyou-yeyu.qmd
+        - chapters/09-qingjiangpu-shuigui.qmd
+        - chapters/10-suqian-qinchai.qmd
+        - chapters/11-xuzhou-yaopu.qmd
+        - chapters/12-kunning-dujiu.qmd
+        - chapters/13-qinan-zhuiyi.qmd
+        - chapters/14-yongshou-muzi.qmd
+        - chapters/15-yongshou-xueshu.qmd
+        - chapters/16-lean-neiyuan.qmd
     - part: "第三卷 · 血战齐鲁"
       chapters:
-        - chapters/11-lvlianghong-yehui.qmd
-        - chapters/12-gaotang-xuezhan.qmd
-        - chapters/13-dezhou-fuqiao.qmd
-        - chapters/14-zhaoyu-candeng.qmd
-        - chapters/15-wumen-bingbian.qmd
+        - chapters/17-lvlianghong-yehui.qmd
+        - chapters/18-jining-chongfeng.qmd
+        - chapters/19-gaotang-xuezhan.qmd
+        - chapters/20-huanglin-xuming.qmd
+        - chapters/21-dezhou-fuqiao.qmd
+        - chapters/22-jingcheng-yuyan.qmd
+        - chapters/23-zhaoyu-candeng.qmd
+        - chapters/24-chaofang-zhongsheng.qmd
+        - chapters/25-wumen-bingbian.qmd
+        - chapters/26-wumen-yujin.qmd
     - part: "第四卷 · 良乡龙吟"
       chapters:
-        - chapters/16-cangzhou-anliu.qmd
-        - chapters/17-hejian-zhuxin.qmd
-        - chapters/18-liangxiang-yizhao.qmd
-        - chapters/19-zongrenfu-duihua.qmd
-        - chapters/20-xuanzong-dengji.qmd
+        - chapters/27-cangzhou-anliu.qmd
+        - chapters/28-hejian-gutong.qmd
+        - chapters/29-hejian-zhuxin.qmd
+        - chapters/30-liangxiang-yizhao.qmd
+        - chapters/31-fengtian-duice.qmd
+        - chapters/32-nanjing-guizhou.qmd
+        - chapters/33-zongrenfu-duihua.qmd
+        - chapters/34-wuying-shijiu.qmd
+        - chapters/35-xuanzong-dengji.qmd
+        - chapters/36-tail-yuxiang.qmd
   appendices:
     - appendix-history.qmd
 
