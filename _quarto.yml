@@ -11,6 +11,13 @@ book:
   date: "2026-11-29"
   search: true
   page-navigation: true
+  page-footer:
+    center: |
+      <div class="book-visit-stats" aria-label="网站访问统计">
+        <span>本页阅读 <span id="vercount_value_page_pv">—</span> 次</span>
+        <span>本站访问 <span id="vercount_value_site_pv">—</span> 次</span>
+        <span>本站访客 <span id="vercount_value_site_uv">—</span> 人</span>
+      </div>
   chapters:
     - index.qmd
     - part: "第一卷 · 钦安冰寒"
@@ -66,6 +73,7 @@ format:
   html:
     theme: litera
     css: styles/custom.css
+    include-in-header: _vercount.html
     toc: true
     toc-depth: 2
     number-sections: false
