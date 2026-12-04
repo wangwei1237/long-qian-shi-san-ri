@@ -66,6 +66,7 @@ book:
         - chapters/36-tail-yuxiang.qmd
   appendices:
     - appendix-history.qmd
+    - appendix-portraits.qmd
 
 lang: zh-Hans
 

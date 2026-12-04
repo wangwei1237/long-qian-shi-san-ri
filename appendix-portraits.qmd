@@ -1,0 +1,108 @@
+# 人物图录 {.unnumbered}
+
+![](imgs/人物总览.jpg){fig-alt="《龙潜十三日》二十六位人物姓名与肖像总览" width="100%"}
+
+## 朱瞻基
+
+![](imgs/01-朱瞻基.png){fig-alt="朱瞻基人物像" width="570" loading="lazy"}
+
+## 朱高炽
+
+![](imgs/02-朱高炽.png){fig-alt="朱高炽人物像" width="570" loading="lazy"}
+
+## 张皇后
+
+![](imgs/03-张皇后.png){fig-alt="张皇后人物像" width="570" loading="lazy"}
+
+## 朱高煦
+
+![](imgs/04-朱高煦.png){fig-alt="朱高煦人物像" width="570" loading="lazy"}
+
+## 朱高燧
+
+![](imgs/05-朱高燧.png){fig-alt="朱高燧人物像" width="570" loading="lazy"}
+
+## 郭贵妃
+
+![](imgs/06-郭贵妃.png){fig-alt="郭贵妃人物像" width="570" loading="lazy"}
+
+## 胡善祥
+
+![](imgs/07-胡善祥.png){fig-alt="胡善祥人物像" width="570" loading="lazy"}
+
+## 孙氏
+
+![](imgs/08-孙氏.png){fig-alt="孙氏人物像" width="570" loading="lazy"}
+
+## 杨荣
+
+![](imgs/09-杨荣.png){fig-alt="杨荣人物像" width="570" loading="lazy"}
+
+## 杨士奇
+
+![](imgs/10-杨士奇.png){fig-alt="杨士奇人物像" width="570" loading="lazy"}
+
+## 夏原吉
+
+![](imgs/11-夏原吉.png){fig-alt="夏原吉人物像" width="570" loading="lazy"}
+
+## 蹇义
+
+![](imgs/12-蹇义.png){fig-alt="蹇义人物像" width="570" loading="lazy"}
+
+## 李时勉
+
+![](imgs/13-李时勉.png){fig-alt="李时勉人物像" width="570" loading="lazy"}
+
+## 郑和
+
+![](imgs/14-郑和.png){fig-alt="郑和人物像" width="570" loading="lazy"}
+
+## 海寿
+
+![](imgs/15-海寿.png){fig-alt="海寿人物像" width="570" loading="lazy"}
+
+## 马云
+
+![](imgs/16-马云.png){fig-alt="马云人物像" width="570" loading="lazy"}
+
+## 孟骥
+
+![](imgs/17-孟骥.png){fig-alt="孟骥人物像" width="570" loading="lazy"}
+
+## 郭玹
+
+![](imgs/18-郭玹.png){fig-alt="郭玹人物像" width="570" loading="lazy"}
+
+## 枚青
+
+![](imgs/19-枚青.png){fig-alt="枚青人物像" width="570" loading="lazy"}
+
+## 周雄
+
+![](imgs/20-周雄.png){fig-alt="周雄人物像" width="570" loading="lazy"}
+
+## 谢青崖
+
+![](imgs/21-谢青崖.png){fig-alt="谢青崖人物像" width="570" loading="lazy"}
+
+## 沈知秋
+
+![](imgs/22-沈知秋.png){fig-alt="沈知秋人物像" width="570" loading="lazy"}
+
+## 林疏影
+
+![](imgs/23-林疏影.png){fig-alt="林疏影人物像" width="570" loading="lazy"}
+
+## 陆明远
+
+![](imgs/24-陆明远.png){fig-alt="陆明远人物像" width="570" loading="lazy"}
+
+## 陈福
+
+![](imgs/25-陈福.png){fig-alt="陈福人物像" width="570" loading="lazy"}
+
+## 杨溥
+
+![](imgs/26-杨溥.png){fig-alt="杨溥人物像" width="570" loading="lazy"}
+
